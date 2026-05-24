@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hyh_navy">#1D3557</color>
+    <color name="hyh_teal">#0F766E</color>
+    <color name="hyh_coral">#E76F51</color>
+    <color name="hyh_gold">#D4A017</color>
+    <color name="hyh_surface">#F7F9FC</color>
+    <color name="hyh_line">#D9E2EC</color>
+    <color name="hyh_text_primary">#14213D</color>
+    <color name="hyh_text_muted">#52606D</color>
+    <color name="hyh_tag_bg">#E6F4F1</color>
+    <color name="hyh_search_bg">#FFFFFF</color>
+    <color name="hyh_gradient_start">#FCEEE6</color>
+    <color name="hyh_gradient_end">#DFF3F0</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

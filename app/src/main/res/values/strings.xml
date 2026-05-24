@@ -1,0 +1,5 @@
+<resources>
+    <string name="hyh_app_name">HYH 通讯录</string>
+    <string name="hyh_splash_subtitle">HYH 的移动终端软件开发课程作业</string>
+    <string name="hyh_summary_format">共 %1$d 位联系人，星标 %2$d 位</string>
+</resources>
